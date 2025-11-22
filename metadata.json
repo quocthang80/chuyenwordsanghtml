@@ -1,0 +1,5 @@
+{
+  "name": "DocuMorph",
+  "description": "A client-side document converter that transforms DOCX files into clean, editable HTML web pages instantly.",
+  "requestFramePermissions": []
+}
